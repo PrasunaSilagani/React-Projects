@@ -1,0 +1,63 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.offers{
+    display: flex;
+    flex-direction: row;
+    margin: 60px;
+    padding: 30px;
+    background-color:#888;
+    border-radius: 10px;
+    color: white;
+}
+#btn{
+   background-color: white;
+   width: 150px;
+   margin-left: 150px;
+   transition: all 0.4s ease;
+}
+#btn:hover{
+    background-color: orange;
+    box-shadow: 2px 2px 5px white;
+    transform: scale(1.1);
+}
+.leftcontent{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 10px;
+}
+.rightcontent{
+    flex: 1.5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.offercircle{
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    background-color: bisque;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    font-size: large;
+    font-weight: bold;
+    box-shadow: 5px 5px 5px #aaa;
+   animation: OfferAnimate 2s  ease-in-out infinite;
+}
+@keyframes OfferAnimate{
+    0%{
+        transform: scale(1);
+    }
+    50%{
+        transform: scale(1.2);
+    }
+    100%{
+        transform: scale(1);
+    }
+}

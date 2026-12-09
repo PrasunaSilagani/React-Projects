@@ -1,0 +1,52 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+.food{
+    margin: 20px;
+    padding: 30px;
+}
+.Pre{
+    margin-left: 20px;
+}
+.heading{
+    padding: 20px;
+}
+.content2{
+    display: flex;
+    justify-content: space-around;
+}
+.cards{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+.card{
+    height: 350px;
+    width: 300px;
+    border: 1px solid #aaa;
+    border-radius: 10px;
+    transition: all 0.5s ease-in-out;
+}
+ .card:hover{
+    height: 350px;
+    width: 300px;
+    box-shadow: 5px 5px 5px #aaa;
+    transform:scale(1.1);
+ }  
+.card img{
+    height: 65%;
+    width: 100%;
+    border-top-left-radius:10px ;
+    border-top-right-radius: 10px;
+}
+.card p{
+   text-align: left;
+   margin-left: 10px;
+}
+.content2,.bottom{
+    display: flex;
+    justify-content: space-between;
+    margin: 10px;
+}

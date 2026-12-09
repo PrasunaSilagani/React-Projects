@@ -1,0 +1,35 @@
+
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+button{
+    height: 40px;
+    width: 80px;
+    background-color: orange;
+    border:2px solid orange;
+    border-radius: 5px;
+}
+nav{
+    text-decoration: none;
+    color: black;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    padding: 15px;
+    justify-content: space-between;
+}
+span{
+    color: orange;
+}
+nav p:hover{
+    color: orange;
+}
+.header{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    justify-content: space-between;
+    margin: 10px;
+}

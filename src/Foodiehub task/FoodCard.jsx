@@ -5,12 +5,12 @@ function foodcard(){
     return(
         <div className="food">
             <div className="Pre"><pre>CUSTOMER FAVOURITES</pre></div>
-            <div className="heading">
+            <div className="headings">
                 <h1>Popular Dishes</h1>
                 <p>Fresh picks,loved by everyone.</p>
             </div>
-            <div className="cards">
-                <div className="card">
+            <div className="foodcards">
+                <div className="foodcard">
                     <img src="./assets/pizza.webp" alt="" />
                     <div className="content2">
                         <h3>Margherlta Pizza</h3>
@@ -22,7 +22,7 @@ function foodcard(){
                         <p>25-30 min</p>
                     </div>
                 </div>
-                <div className="card">
+                <div className="foodcard">
                     <img src="./assets/burger.webp" alt="" />
                     <div className="content2">
                         <h3>Cheese Burger</h3>
@@ -34,7 +34,7 @@ function foodcard(){
                         <p>20-25 min</p>
                     </div>
                 </div>
-                <div className="card">
+                <div className="foodcard">
                     <img src="./assets/biryani.webp" alt="" />
                     <div className="content2">
                         <h3>Chicken Biryani</h3>
@@ -46,7 +46,7 @@ function foodcard(){
                         <p>30-35 min</p>
                     </div>
                 </div>
-                <div className="card">
+                <div className="foodcard">
                     <img src="./assets/dessert.jpg" alt="" />
                     <div className="content2">
                         <h3>Cheesecake</h3>

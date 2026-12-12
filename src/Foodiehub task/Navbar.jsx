@@ -11,7 +11,7 @@ function navbar(){
           <p>Offers</p>
           <p>Order</p>
            </nav>
-            <button>Login</button>
+            <button id="login">Login</button>
         </div>
     )
 }

@@ -1,4 +1,4 @@
-/*-------Movie slides------
+
  *{
     margin: 0px;
     padding: 0px;
@@ -21,7 +21,7 @@
     z-index: 1;
     -webkit-text-stroke: 3px white;
 }
-.card{
+.moviecard{
     border: 2px solid black;
     border-radius: 10px;
     margin: 25px;
@@ -33,11 +33,11 @@
     background-color: #FFEED9;
     transition: all 0.5s ease;
 }
-.card:hover{
+.moviecard:hover{
     transform: scale(1.1);
      box-shadow: 5px 5px 5px #aaa;
 }
-.card img{
+.moviecard img{
     height: 70%;
     width: 100%;
     border-top-left-radius: 10px;
@@ -46,102 +46,5 @@
 .rating,.moviename{
     text-align: center;
     color:#6c380c;
-} */
-
-/* carousel */
-.container {
-    background-color: #072e38;
-    min-height: 100vh;
-    padding: 30px;
-    color: white;
 }
 
-.heading {
-    text-align: center;
-    margin-bottom: 40px;
-}
-
-.slider {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 20px;
-}
-
-.movie-row {
-    display: flex;
-    gap: 30px;
-    overflow: hidden;
-    width: 100%;
-    max-width: 1050px;
-}
-
-.movie-item {
-    flex: 0 0 calc((100% - 60px) / 3);
-    min-width: 0;
-    position: relative;
-}
-
-.card {
-    background-color: white;
-    color: black;
-    border-radius: 10px;
-    overflow: hidden;
-    text-align: center;
-    padding-bottom: 20px;
-    transition: transform 0.3s ease;
-}
-
-.card:hover {
-    transform: scale(1.04);
-}
-
-.card img {
-    width: 100%;
-    height: 280px;
-    object-fit: contain;
-}
-
-.moviename {
-    font-size: 22px;
-    margin: 15px 5px 5px;
-}
-
-.rating {
-    margin-top: 10px;
-}
-
-.movie-card {
-    position: absolute;
-    z-index: 2;
-    bottom: 0px;
-    left: 5px;
-}
-
-.number {
-    color: white;
-    font-size: 35px;
-    font-weight: bold;
-    margin: 0px;
-    text-shadow: 2px 2px 5px black;
-
-}
-
-.arrow {
-    background-color: #E9C5A2;
-    color: white;
-    border: none;
-    border-radius: 8px;
-    padding: 15px;
-    font-size: 25px;
-    cursor: pointer;
-}
-
-.arrow:hover {
-    background-color: #E9C5A2;
-}
-
-.arrow:disabled {
-    opacity: 0.3;
-    cursor: not-allowed;
-}

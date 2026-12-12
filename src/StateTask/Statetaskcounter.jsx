@@ -18,7 +18,7 @@ export default class Statetaskcounter extends Component {
   render() {
     return (
       <div className='body'>
-        <div className='card'>
+        <div className='cards'>
             <h2 className='heading'>STATE TASK USING CLASS COMPONENT</h2>
             <h3 className='subheading'>Counter Application</h3>
             <h6 className='count'>Current Count</h6>

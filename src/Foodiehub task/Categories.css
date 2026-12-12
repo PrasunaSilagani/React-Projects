@@ -36,12 +36,12 @@ pre{
     height: 50px;
     width: 50px;
 }
-.heading{
+.headings{
     display: flex;
     flex-direction: row;
     justify-content: space-between;
 }
-.heading p{
+.headings p{
     font-size: 12px;
     padding: 15px;
 }

@@ -1,5 +1,5 @@
 import React,{Component} from "react";
-import Movie from './Movieslides/Movieslide'
+import Movie from './Movieslide'
 export default class App extends Component{
   render(){
     return(

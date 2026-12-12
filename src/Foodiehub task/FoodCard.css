@@ -10,38 +10,38 @@
 .Pre{
     margin-left: 20px;
 }
-.heading{
+.headings{
     padding: 20px;
 }
 .content2{
     display: flex;
     justify-content: space-around;
 }
-.cards{
+.foodcards{
     display: flex;
     flex-direction: row;
     gap: 20px;
 }
-.card{
+.foodcard{
     height: 350px;
     width: 300px;
     border: 1px solid #aaa;
     border-radius: 10px;
     transition: all 0.5s ease-in-out;
 }
- .card:hover{
+ .foodcard:hover{
     height: 350px;
     width: 300px;
     box-shadow: 5px 5px 5px #aaa;
     transform:scale(1.1);
  }  
-.card img{
+.foodcard img{
     height: 65%;
     width: 100%;
     border-top-left-radius:10px ;
     border-top-right-radius: 10px;
 }
-.card p{
+.foodcard p{
    text-align: left;
    margin-left: 10px;
 }

@@ -5,7 +5,7 @@ function categories(){
     return(
         <div className="category">
            <div className="Pre"> <pre>EXPLORE</pre></div>
-            <div className="heading">
+            <div className="headings">
                 <h1>Browse by category</h1>
             <p>something delicious for every craving</p>
             </div>

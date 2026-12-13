@@ -14,7 +14,7 @@ export default class App extends Component{
       <Movie  number={8}  url="assets/scene.webp" name="Scene" rating="4.0"/>
       <Movie  number={9}  url="assets/hinanna.webp" name="Hi nanna" rating="4.8"/>
       <Movie  number={10}  url="assets/sita-ramam.jpg" name="SitaRamam" rating="4.9"/>
-      <Movie  number={11}  url="assets/Spiderman.png" name="Spiderman" rating="4.5"/></div>
+      <Movie  number={11}  url="assets/spiderman.png" name="Spiderman" rating="4.5"/></div>
     )
   }
 }

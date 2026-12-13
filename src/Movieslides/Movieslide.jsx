@@ -20,7 +20,7 @@
 
  //carosuel
  import React from "react";
-import ReactDOM from 'react-dom/client'
+
 import './Movieslides.css'
 export default function Movie(Movie){
     return(

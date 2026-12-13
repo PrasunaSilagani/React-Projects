@@ -1,5 +1,5 @@
 import React from "react";
-import ReactDOM from 'react-dom/client'
+
 import './FoodCard.css'
 function foodcard(){
     return(

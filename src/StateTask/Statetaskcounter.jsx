@@ -22,7 +22,7 @@ export default class Statetaskcounter extends Component {
             <h2 className='heading'>STATE TASK USING CLASS COMPONENT</h2>
             <h3 className='subheading'>Counter Application</h3>
             <h6 className='count'>Current Count</h6>
-            <h2 className='number'>{this.state.count}</h2>
+            <h2 className='numbers'>{this.state.count}</h2>
             <button id="inc" onClick={this.handleIncrement}>+Increment</button>
             <button id="dec" onClick={this.handleDecrement}>-Decrement</button>
             <button id="reset" onClick={()=>{this.setState({count:0})}}>Reset</button>
